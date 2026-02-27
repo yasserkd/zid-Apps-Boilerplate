@@ -1,0 +1,31 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --zid-lavender: #8F54DB;
+    --zid-desert: #FF8C3A;
+    --zid-gold: #F9E683;
+    --zid-sky: #6BE3E3;
+    --zid-emerald: #9EEC98;
+    --zid-dates: #54421C;
+  }
+
+  body {
+    @apply antialiased text-slate-800;
+    font-feature-settings: 'kern' 1, 'liga' 1;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  ::selection {
+    background-color: rgba(143, 84, 219, 0.15);
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
